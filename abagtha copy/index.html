@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abagtha Marketing Services</title>
+<meta name="description" content="Abagtha Marketing Services structures, packages, and processes personal and business loans that get approved.">
+<link rel="icon" href="image/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abagtha Marketing Services">
+<meta property="og:description" content="Personal and business loan packaging and processing in Alabang, Muntinlupa.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Abagtha Marketing Services","email":"abagtha.inquiry@outlook.com","address":{"@type":"PostalAddress","streetAddress":"Unit 706 Richville Corporate Center, Madrigal Business Park, Alabang","addressLocality":"Muntinlupa","postalCode":"1770","addressCountry":"PH"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Abagtha Marketing Services, home">
+      <img src="image/logo.png" alt="Abagtha logo" width="60" height="60">
+      <span><b>Abagtha</b><small>Marketing Services</small></span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#visit">Location</a></li>
+      <li><a href="#faqs">FAQs</a></li>
+      <li><a class="btn" href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ===== HOME ===== -->
+<section id="home" aria-labelledby="hero-title">
+  <span class="blob a"></span><span class="blob b"></span>
+  <div class="wrap hero">
+    <div>
+      <h1 id="hero-title">We structure, package, and process loans that get approved</h1>
+      <p>At Abagtha Marketing Services, your financial needs deserve the right support. Discover accessible personal loan solutions designed to help you manage expenses, pursue your goals, and move forward with confidence.</p>
+      <div class="actions"><a class="btn" href="#contact">Ask about a loan</a><a class="btn ghost" href="#services">See loan options</a></div>
+    </div>
+    <div class="hero-art"><img src="image/logo.png" alt="Abagtha logo: a hand holding a colorful flower inside a green circle"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" aria-labelledby="about-title">
+  <span class="blob"></span>
+  <div class="wrap">
+    <h2 class="title" id="about-title">About Us</h2>
+    <div class="about">
+      <div>
+        <!-- company background -->
+        <p>Abagtha Marketing Services helps individuals and business owners prepare, organize, and submit loan applications to trusted banks and lending companies. We guide you through every requirement so your application is complete, clear, and ready for approval.</p>
+        <p>Our team explains the process in plain language, matches you with banks or lending companies that fit your needs, and follows your application from the first document to the final release.</p>
+        <div class="mv">
+          <div><h3>Our Mission</h3><p style="margin:0">To make loan applications simpler and more successful for every client we serve.</p></div>
+          <div><h3>Our Vision</h3><p style="margin:0">To be a trusted partner for people and businesses working toward their financial goals.</p></div>
+        </div>
+      </div>
+      <div class="why">
+        <h3>Why Choose Us</h3>
+        <p><strong>Complete application packaging</strong>We prepare and check your documents before they reach the bank or lending company.</p>
+        <p><strong>Access to multiple banks and lending companies</strong>Compare banks and lending companies in one place.</p>
+        <p><strong>Guidance from start to finish</strong>We stay with you until your application is disbursed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" aria-labelledby="svc-title">
+  <div class="banner"><div class="wrap"><h2 id="svc-title">Our Services</h2><p>Choose a loan type to see how to apply and which banks or lending companies we work with.</p></div></div>
+  <div class="wrap svc-body" aria-live="polite">
+
+    <!-- View 1: overview -->
+    <div class="svc-view" id="view-overview">
+      <div class="svc-grid">
+        <button class="pill" data-loan="personal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><strong>Personal Loan</strong><span>Funds for everyday expenses, education, home needs, and personal goals.</span> </button>
+        <button class="pill" data-loan="business"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg><strong>Business Loan</strong><span>Capital to start, run, or grow your business with the right bank or lending company.</span></button>
+      </div>
+    </div>
+
+    <!-- View 2: loan detail (shared by both loan types) -->
+    <div class="svc-view" id="view-detail" hidden>
+      <div class="crumb"><button class="btn ghost" data-back="overview">&larr; Back to Our Services</button></div>
+      <h3 class="view-title" id="detail-title"></h3>
+      <div class="detail">
+        <div class="howto"><h3 id="howto-title"></h3><ol id="howto-steps"></ol></div>
+        <button class="pill" id="open-banks">Available Banks and Lending Companies</button>
+      </div>
+    </div>
+
+    <!-- View 3: banks and lending companies (shared by both loan types) -->
+    <div class="svc-view" id="view-banks" hidden>
+      <div class="crumb">
+        <button class="btn ghost" data-back="detail">&larr; Back</button>
+        <button class="btn ghost" data-back="overview">Our Services</button>
+      </div>
+      <h3 class="view-title">Banks and Lending Companies</h3>
+      <p class="lead" id="banks-lead"></p>
+      <div class="actions" id="collateral" role="group" aria-label="Collateral option" hidden></div>
+      <div class="bank-grid" id="bank-grid"></div>
+      <div class="req" id="req" hidden tabindex="-1">
+        <h3 id="req-title"></h3>
+        <div id="req-list"></div>
+        <a class="btn" href="#contact">Apply through Abagtha</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VISIT US ===== -->
+<section id="visit" aria-labelledby="visit-title">
+  <span class="blob"></span>
+  <div class="wrap">
+    <h2 class="title" id="visit-title">Visit Us</h2>
+    <p class="sub">Drop by our office for a face-to-face consultation.</p>
+    <div class="visit">
+      <dl class="info">
+        <div><dt>Address</dt><dd>Unit 706 Richville Corporate Center, Madrigal Business Park, Alabang, Muntinlupa, 1770 Metro Manila</dd></div>
+        <div><dt>Phone Number</dt><dd>(63) 935 266 0278</dd></div>
+        <div><dt>Landline</dt><dd>(02) 8637 6123</dd></div>
+        <div><dt>Office Hours</dt><dd>Monday to Friday, 9:00 AM to 6:00 PM</dd></div>
+      </dl>
+      <div class="map">
+        <iframe
+            src="https://www.google.com/maps?q=Richville+Corporate+Center+Alabang+Muntinlupa+Philippines&output=embed"
+            width="600"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT US (Google Apps Script) ===== -->
+<section id="contact" aria-labelledby="contact-title">
+  <span class="blob"></span>
+  <div class="wrap">
+    <h2 class="title" id="contact-title">Contact Us</h2>
+    <p class="sub">Tell us what you need and we will reply with your next steps.</p>
+  
+    <form id="contact-form" action="https://script.google.com/macros/s/AKfycbxmQQ585JrnXL17vrOOlCo4iyAnRmamnIGcotS5GmeiN-t8p2s3RwoPea9eJ_Hc8BlEvw/exec" method="POST">
+      <div class="field">
+        <label for="name">Full Name <span aria-hidden="true">*</span></label>
+        <input id="name" name="name" maxlength="100" type="text" autocomplete="name" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address <span aria-hidden="true">*</span></label>
+        <input id="email" name="email" maxlength="150" type="email" autocomplete="email" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Contact Number <span aria-hidden="true">*</span></label>
+        <input id="phone" name="phone" maxlength="20" type="tel" autocomplete="tel" pattern="[0-9+()\-\s]{7,20}" title="Enter a valid contact number" required>
+      </div>
+
+      <div class="field">
+        <label for="subject">Subject <span aria-hidden="true">*</span></label>
+        <input id="subject" name="subject" maxlength="150" type="text" required>
+      </div>
+
+      <div class="field full">
+        <label for="message">Message <span aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" maxlength="3000" required></textarea>
+      </div>
+
+      <div class="field full consent">
+        <label><input type="checkbox" name="consent" value="yes" required> I agree that Abagtha may use these details to respond to my inquiry.</label>
+        <details><summary>How your details are handled</summary><p>This form is processed through Google services (Apps Script, Sheets and Gmail). We use your details to reply and to help with a loan application if you ask us to. To access, correct or delete them, email abagtha.inquiry@outlook.com. Please do not send ID numbers or bank account numbers here.</p></details>
+      </div>
+
+      <input class="hp" type="text" name="sf_extra" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="status" id="form-status" role="status" hidden></p>
+      <button class="btn" type="submit" id="send">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FAQs ===== -->
+<section id="faqs" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 class="title" id="faq-title">Frequently Asked Questions</h2>
+    <div class="faq" id="faq"></div>
+    <noscript><p>Turn on JavaScript to see loan options and FAQs, or email abagtha.inquiry@outlook.com.</p></noscript>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="f-brand"><img src="image/logo.png" alt="Abagtha logo" width="64" height="64"><b>Abagtha<br>Marketing Services</b></div>
+        <p style="margin:0;max-width:28rem">We structure, package, and process personal and business loans so more applications get approved.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li>
+          <li><a href="#visit">Location</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#faqs">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>Unit 706 Richville Corporate Center, Madrigal Business Park, Alabang, Muntinlupa, 1770 Metro Manila</li>
+          <li><a href="mailto:abagtha.inquiry@outlook.com">abagtha.inquiry@outlook.com</a></li>
+          <!-- Social Media -->
+          <li><a href="https://www.facebook.com/AbagthaMarketing/" target="_blank" rel="noopener">Facebook</a> &nbsp;</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">&copy; <span id="year">2026</span> Abagtha Marketing Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
